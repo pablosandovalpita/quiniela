@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>La Quiniela</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+    }
+    h1 {
+        text-align: center;
+        color: #003366;
+    }
+    .info {
+        text-align: center;
+        margin-bottom: 10px;
+        font-size: 14px;
+    }
+    table {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 14px;
+    }
+    th, td {
+        border: 1px solid #ccc;
+        text-align: center;
+        padding: 5px;
+    }
+    th {
+        background-color: #f0f0f0;
+        font-weight: bold;
+    }
+    #pronosticos td {
+        text-align: center;
+        font-weight: bold;
+        background-color: #e6e6e6;
+    }
+    .casilla label {
+        display: inline-block;
+        width: 30px;
+        height: 30px;
+        border: 1px solid #ccc;
+        line-height: 30px;
+        cursor: pointer;
+    }
+    .casilla input[type="checkbox"] {
+        display: none;
+    }
+    .casilla input[type="checkbox"]:checked + label {
+        background-color: red;
+        color: white;
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+
+<h1>SENCILLO - 261</h1>
+<div class="info">
+    Jornada: 1 | Fecha: 23-8-15
+</div>
+
+<table>
+    <tr id="pronosticos">
+        <td colspan="5">PRONÓSTICOS</td>
+    </tr>
+    <tr>
+        <th>#</th>
+        <th>PARTIDO</th>
+        <th>1</th>
+        <th>X</th>
+        <th>2</th>
+    </tr>
+
+    <tr>
+        <td>1</td>
+        <td>DEPORTIVO - R. SOCIEDAD</td>
+        <td class="casilla"><input type="checkbox" id="p1-1"><label for="p1-1">1</label></td>
+        <td class="casilla"><input type="checkbox" id="p1-X"><label for="p1-X">X</label></td>
+        <td class="casilla"><input type="checkbox" id="p1-2"><label for="p1-2">2</label></td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>RAYO VALLECANO - VALENCIA</td>
+        <td class="casilla"><input type="checkbox" id="p2-1"><label for="p2-1">1</label></td>
+        <td class="casilla"><input type="checkbox" id="p2-X"><label for="p2-X">X</label></td>
+        <td class="casilla"><input type="checkbox" id="p2-2"><label for="p2-2">2</label></td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>ATHLETIC CLUB - BARCELONA</td>
+        <td class="casilla"><input type="checkbox" id="p3-1"><label for="p3-1">1</label></td>
+        <td class="casilla"><input type="checkbox" id="p3-X"><label for="p3-X">X</label></td>
+        <td class="casilla"><input type="checkbox" id="p3-2"><label for="p3-2">2</label></td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>SPORTING - R. MADRID</td>
+        <td class="casilla"><input type="checkbox" id="p4-1"><label for="p4-1">1</label></td>
+        <td class="casilla"><input type="checkbox" id="p4-X"><label for="p4-X">X</label></td>
+        <td class="casilla"><input type="checkbox" id="p4-2"><label for="p4-2">2</label></td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>BETIS - VILLARREAL</td>
+        <td class="casilla"><input type="checkbox" id="p5-1"><label for="p5-1">1</label></td>
+        <td class="casilla"><input type="checkbox" id="p5-X"><label for="p5-X">X</label></td>
+        <td class="casilla"><input type="checkbox" id="p5-2"><label for="p5-2">2</label></td>
+    </tr>
+    <tr>
+        <td>6</td>
+        <td>ESPANYOL - GETAFE</td>
+        <td class="casilla"><input type="checkbox" id="p6-1"><label for="p6-1">1</label></td>
+        <td class="casilla"><input type="checkbox" id="p6-X"><label for="p6-X">X</label></td>
+        <td class="casilla"><input type="checkbox" id="p6-2"><label for="p6-2">2</label></td>
+    </tr>
+    <tr>
+        <td>7</td>
+        <td>LEVANTE - CELTA</td>
+        <td class="casilla"><input type="checkbox" id="p7-1"><label for="p7-1">1</label></td>
+        <td class="casilla"><input type="checkbox" id="p7-X"><label for="p7-X">X</label></td>
+        <td class="casilla"><input type="checkbox" id="p7-2"><label for="p7-2">2</label></td>
+    </tr>
+    <tr>
+        <td>8</td>
+        <td>ALMERÍA - LEGANÉS</td>
+        <td class="casilla"><input type="checkbox" id="p8-1"><label for="p8-1">1</label></td>
+        <td class="casilla"><input type="checkbox" id="p8-X"><label for="p8-X">X</label></td>
+        <td class="casilla"><input type="checkbox" id="p8-2"><label for="p8-2">2</label></td>
+    </tr>
+    <tr>
+        <td>9</td>
+        <td>MIRANDÉS - ZARAGOZA</td>
+        <td class="casilla"><input type="checkbox" id="p9-1"><label for="p9-1">1</label></td>
+        <td class="casilla"><input type="checkbox" id="p9-X"><label for="p9-X">X</label></td>
+        <td class="casilla"><input type="checkbox" id="p9-2"><label for="p9-2">2</label></td>
+    </tr>
+    <tr>
+        <td>10</td>
+        <td>LAGOSTERA - OSASUNA</td>
+        <td class="casilla"><input type="checkbox" id="p10-1"><label for="p10-1">1</label></td>
+        <td class="casilla"><input type="checkbox" id="p10-X"><label for="p10-X">X</label></td>
+        <td class="casilla"><input type="checkbox" id="p10-2"><label for="p10-2">2</label></td>
+    </tr>
+    <tr>
+        <td>11</td>
+        <td>OVIEDO - LUGO</td>
+        <td class="casilla"><input type="checkbox" id="p11-1"><label for="p11-1">1</label></td>
+        <td class="casilla"><input type="checkbox" id="p11-X"><label for="p11-X">X</label></td>
+        <td class="casilla"><input type="checkbox" id="p11-2"><label for="p11-2">2</label></td>
+    </tr>
+    <tr>
+        <td>12</td>
+        <td>GIMNÁSTIC - ALBACETE</td>
+        <td class="casilla"><input type="checkbox" id="p12-1"><label for="p12-1">1</label></td>
+        <td class="casilla"><input type="checkbox" id="p12-X"><label for="p12-X">X</label></td>
+        <td class="casilla"><input type="checkbox" id="p12-2"><label for="p12-2">2</label></td>
+    </tr>
+    <tr>
+        <td>13</td>
+        <td>ALCORCÓN - MALLORCA</td>
+        <td class="casilla"><input type="checkbox" id="p13-1"><label for="p13-1">1</label></td>
+        <td class="casilla"><input type="checkbox" id="p13-X"><label for="p13-X">X</label></td>
+        <td class="casilla"><input type="checkbox" id="p13-2"><label for="p13-2">2</label></td>
+    </tr>
+    <tr>
+        <td>14</td>
+        <td>CÓRDOBA - VALLADOLID</td>
+        <td class="casilla"><input type="checkbox" id="p14-1"><label for="p14-1">1</label></td>
+        <td class="casilla"><input type="checkbox" id="p14-X"><label for="p14-X">X</label></td>
+        <td class="casilla"><input type="checkbox" id="p14-2"><label for="p14-2">2</label></td>
+    </tr>
+
+   
+    <tr>
+        <td colspan="5" style="text-align:center; font-weight:bold;">PLENO AL 15</td>
+    </tr>
+    <tr>
+        <td>15</td>
+        <td>AT. MADRID - LAS PALMAS</td>
+        <td class="casilla"><input type="checkbox" id="p15-0"><label for="p15-0">0</label></td>
+        <td class="casilla"><input type="checkbox" id="p15-1"><label for="p15-1">1</label></td>
+        <td class="casilla"><input type="checkbox" id="p15-2"><label for="p15-2">2</label></td>
+         <td class="casilla"><input type="checkbox" id="p15-2"><label for="p15-2">M</label></td>
+    </tr>
+</table>
+
+</body>
+</html>
